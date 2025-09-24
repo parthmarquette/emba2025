@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "totalPoints": 100,
+  "overallPass": 70,
+  "minGateKeys": [
+    "strategic_fit",
+    "outcomes_impact"
+  ],
+  "criteria": [
+    {
+      "key": "strategic_fit",
+      "label": "Strategic fit and purpose alignment",
+      "description": "Crosswalk to company purpose and CSR pillars. Align with ISO 26000 and GRI topics.",
+      "weight": 20,
+      "minRequired": 12
+    },
+    {
+      "key": "outcomes_impact",
+      "label": "Outcomes and impact model",
+      "description": "Logic model with indicators, baselines, targets. Optional SROI analysis.",
+      "weight": 20,
+      "minRequired": 12
+    },
+    {
+      "key": "measurement_reporting",
+      "label": "Measurement and reporting",
+      "description": "KPIs structured using GRI practices and clear cadence.",
+      "weight": 15
+    },
+    {
+      "key": "governance_finance",
+      "label": "Governance and finance",
+      "description": "Audited or reviewed financials, board oversight, risk and compliance controls.",
+      "weight": 15
+    },
+    {
+      "key": "employee_engagement",
+      "label": "Employee engagement",
+      "description": "Skills based and team opportunities with estimates.",
+      "weight": 10
+    },
+    {
+      "key": "community_equity",
+      "label": "Community relevance and equity",
+      "description": "Stakeholder engagement, equity, inclusion aligned with ISO 26000.",
+      "weight": 10
+    },
+    {
+      "key": "feasibility_risk",
+      "label": "Feasibility and risk",
+      "description": "Permits, vendor readiness, and realistic schedule.",
+      "weight": 5
+    },
+    {
+      "key": "comms_brand",
+      "label": "Communications and brand value",
+      "description": "Messaging, assets, and brand safety checks.",
+      "weight": 5
+    }
+  ]
+}
